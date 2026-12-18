@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/game/layout,_N_T_/game/[slug]/layout,_N_T_/game/[slug]/page,_N_T_/game/number-memory"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/33df713e753d7b50e1150220ad926564ae975c786a322a48f75bc9eda82798a5/$/game/number-memory",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/game/[slug]/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/categories/layout,_N_T_/categories/[slug]/layout,_N_T_/categories/[slug]/page,_N_T_/categories/math-arena"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a6cf276e8c9ed71280c125ae69f16599f1a178d5a67cef725832cc9ad0ba694e/$/categories/math-arena",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/categories/[slug]/page"
+    },
+    "isFallback": false
+  }
+}

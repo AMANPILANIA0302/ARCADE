@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="ArcadeHub Logo">
+  <!-- Cabinet body -->
+  <path d="M16 10C16 7.79086 17.7909 6 20 6H44C46.2091 6 48 7.79086 48 10V17L52 29V54C52 56.2091 50.2091 58 48 58H16C13.7909 58 12 56.2091 12 54V29L16 17V10Z" fill="#7765E3" stroke="#202033" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Marquee top glow -->
+  <rect x="19" y="9.5" width="26" height="7" rx="2.5" fill="#FFD84D" stroke="#202033" stroke-width="2"/>
+  <circle cx="24" cy="13" r="1.5" fill="#E65BD5"/>
+  <circle cx="32" cy="13" r="1.5" fill="#7765E3"/>
+  <circle cx="40" cy="13" r="1.5" fill="#45DDE0"/>
+  <!-- Screen bezel -->
+  <rect x="18" y="20" width="28" height="19" rx="3.5" fill="#202033"/>
+  <!-- CRT Screen -->
+  <rect x="20.5" y="22.5" width="23" height="14" rx="2" fill="#45DDE0"/>
+  <!-- Screen shine -->
+  <path d="M22.5 24.5H29L22.5 31V24.5Z" fill="#FFFFFF" fill-opacity="0.45"/>
+  <!-- Pixel heart/invader on screen -->
+  <rect x="27" y="26" width="2.5" height="2.5" rx="0.5" fill="#202033"/>
+  <rect x="34.5" y="26" width="2.5" height="2.5" rx="0.5" fill="#202033"/>
+  <path d="M27.5 31.5H36.5" stroke="#202033" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="25" y="30" width="2.2" height="2.2" rx="0.5" fill="#E65BD5"/>
+  <rect x="36.8" y="30" width="2.2" height="2.2" rx="0.5" fill="#E65BD5"/>
+  <!-- Control deck -->
+  <path d="M12.5 41.5L17.5 39H46.5L51.5 41.5L49 46H15L12.5 41.5Z" fill="#5D4BD1" stroke="#202033" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Joystick -->
+  <rect x="20" y="37" width="2.4" height="5.5" rx="1.2" fill="#202033"/>
+  <circle cx="21.2" cy="36.2" r="3" fill="#E65BD5" stroke="#202033" stroke-width="1.8"/>
+  <!-- Arcade Buttons -->
+  <circle cx="34.5" cy="42.2" r="2.1" fill="#FFD84D" stroke="#202033" stroke-width="1.5"/>
+  <circle cx="40.5" cy="41.2" r="2.1" fill="#45DDE0" stroke="#202033" stroke-width="1.5"/>
+  <circle cx="45" cy="43.2" r="1.7" fill="#E65BD5" stroke="#202033" stroke-width="1.4"/>
+  <!-- Coin slot panel -->
+  <rect x="24" y="48.5" width="16" height="6.5" rx="1.8" fill="#202033"/>
+  <rect x="27" y="50.5" width="2.5" height="2.8" rx="0.6" fill="#FFD84D"/>
+  <rect x="34.5" y="50.5" width="2.5" height="2.8" rx="0.6" fill="#FFD84D"/>
+</svg>
